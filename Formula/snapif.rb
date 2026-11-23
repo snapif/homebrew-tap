@@ -1,25 +1,25 @@
 class Snapif < Formula
   desc "Snapif scores one tool call and returns Auto, Review, or Escalate."
   homepage "https://github.com/snapif/snapif"
-  version "0.2.11"
+  version "0.2.12"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.11/snapif-aarch64-apple-darwin.tar.xz"
-      sha256 "404c30c2e03a612a429340392baf923734c2e5c6a4db737ef7e46451374d9379"
+      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.12/snapif-aarch64-apple-darwin.tar.xz"
+      sha256 "04fd0f2a03201f05f251fe9011030491319ec331b2b05fd0f7d13d684640e815"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.11/snapif-x86_64-apple-darwin.tar.xz"
-      sha256 "3fd24f8d449d2f7e8ff83f01299e58dd0fd325d0bd3a5f536e1e1516a19de78f"
+      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.12/snapif-x86_64-apple-darwin.tar.xz"
+      sha256 "f25ad586efda5d22004caaf8c9dc4649d2f47005e762c17bcea80590865e7791"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.11/snapif-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "69debcc224b58851cb1157139e6468463b7d0c58a22bd03cc82b7fc66c7f9a7b"
+      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.12/snapif-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8b370e20156f749573a0931eb25b8fa7852f6d23b5dc8f8856d8026b3493dcb5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.11/snapif-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fa7a6a781b85f97938a5aebd3e1843b99f5d28316012a3684e5e0e0235ec6548"
+      url "https://github.com/snapif/snapif/releases/download/snapif-v0.2.12/snapif-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6ae377bdb44957dd700b50ec688b66d6418663363984d8fb8dd2d41bf8c7196a"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
